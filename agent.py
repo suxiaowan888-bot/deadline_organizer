@@ -4,7 +4,8 @@ from datetime import datetime
 
 import storage
 from llm_client import call_model
-from tools import SYSTEM_PROMPT, TOOLS, read_tool_call, validate_tool_call, run_tool
+from tools import (SYSTEM_PROMPT, TOOLS, read_tool_call, validate_tool_call, run_tool,
+                   certainty_problem, CHECK_MODE)
 
 MAX_STEPS = 6
 TRACE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "trace.txt")
@@ -89,7 +90,17 @@ def handle_message(messages, user_words, user_text, trace):
                 result = {"error": error}
                 log(trace, "    REJECTED: " + error)
             else:
-                result = run_tool(name, arguments)                                # executor
+                # Certainty check: look at the user's own latest message, not the model's date_phrase
+                hedge = ""
+                if name == "add_task":
+                    hedge = certainty_problem(user_text)
+                if hedge != "":
+                    log(trace, "    CERTAINTY CHECK (" + CHECK_MODE + "): not sure, " + hedge)
+                    result = {"saved": False, "date_status": "unconfirmed",
+                              "note": "The date is not certain: " + hedge + ".",
+                              "next_step": "Ask the user to confirm the date before saving."}
+                else:
+                    result = run_tool(name, arguments)                            # executor
                 log(trace, "    RESULT: " + json.dumps(result, ensure_ascii=False))
                 if result.get("saved"):
                     saved_ids.append(result["task"]["id"])
@@ -120,7 +131,8 @@ def show_file():
 def save_trace(trace):
     """Add this session's trace to trace.txt."""
     with open(TRACE_FILE, "a", encoding="utf-8") as file:
-        file.write("===== Session " + datetime.now().strftime("%Y-%m-%d %H:%M:%S") + " =====\n")
+        file.write("===== Session " + datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+                   + " (certainty check: " + CHECK_MODE + ") =====\n")
         for line in trace:
             file.write(line + "\n")
         file.write("\n")

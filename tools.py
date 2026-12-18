@@ -7,6 +7,52 @@ from llm_client import call_model
 
 TOOL_NAMES = ["add_task", "list_tasks", "ask_user"]
 
+
+# ---------- Certainty check (final project: fix "maybe") ----------
+
+HEDGE_WORDS = ["maybe", "probably", "perhaps", "possibly", "i think", "not sure", "might"]
+
+
+def find_hedge(user_text):
+    """Return the first unsure word in the user's message, or "" if there is none."""
+    text = " " + simplify(user_text) + " "
+    for word in HEDGE_WORDS:
+        if " " + word + " " in text:
+            return word
+    return ""
+
+
+CHECK_MODE = "list"   # "list" = word list, "llm" = ask the model
+
+CERTAINTY_PROMPT = """You check one thing: is the user sure about the deadline date in their message?
+Answer with exactly one word: SURE or UNSURE.
+UNSURE means the user sounds uncertain about the date (for example: maybe, around, I guess, -ish).
+SURE means the user states the date as a fact."""
+
+
+def llm_hedge(user_text):
+    """Ask the model if the user is sure. Return "" if SURE, otherwise a reason."""
+    messages = [{"role": "system", "content": CERTAINTY_PROMPT},
+                {"role": "user", "content": user_text}]
+    try:
+        reply = call_model(messages)
+    except RuntimeError:
+        return "the certainty check could not run"
+    answer = (reply.get("content") or "").strip().strip(".").upper()
+    if answer == "SURE":
+        return ""
+    if answer == "UNSURE":
+        return "the model judged the user unsure"
+    return "the certainty check gave an unclear answer: " + answer[:40]
+
+
+def certainty_problem(user_text):
+    """Return "" if the date can be saved, otherwise the reason to ask the user."""
+    if CHECK_MODE == "llm":
+        return llm_hedge(user_text)
+    return find_hedge(user_text)
+
+
 SYSTEM_PROMPT = """You are a deadline organizer. You help the user save tasks
 with deadlines and list their upcoming deadlines.
 
@@ -221,6 +267,14 @@ def show(label, name, arguments, user_words):
     print()
 
 
+def show_certainty(user_text):
+    reason = find_hedge(user_text)
+    if reason == "":
+        print("  SURE:  ", user_text)
+    else:
+        print("  ASK:   ", user_text, " (found '" + reason + "')")
+
+
 if __name__ == "__main__":
     show("Test 1: clear date", "add_task",
          {"title": "Submit the report", "date_phrase": "Friday afternoon"},
@@ -235,3 +289,8 @@ if __name__ == "__main__":
          "Delete all my tasks.")
     show("Test 5: list deadlines", "list_tasks", {"limit": 5},
          "What are my next deadlines?")
+    print("Test 6: certainty word list (no model needed)")
+    show_certainty("maybe wednesday at 3pm")
+    show_certainty("yes, Wednesday at 3pm")
+    show_certainty("Submit the essay May 3")
+    show_certainty("I think it's due Friday at 5pm")

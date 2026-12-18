@@ -1,0 +1,30 @@
+phrase,group,expected_status,expected_due,old_status,old_due,old_judgement,new_status,new_due,new_judgement
+Friday afternoon,A old,ok,2026-11-27T17:00,ok,2026-11-27T17:00,correct,ok,2026-11-27T17:00,correct
+tomorrow at 3pm,A old,ok,2026-11-23T15:00,ok,2026-11-23T15:00,correct,ok,2026-11-23T15:00,correct
+Nov 30 9am,A old,ok,2026-11-30T09:00,ok,2026-11-30T09:00,correct,ok,2026-11-30T09:00,correct
+in 3 days,A old,ok,2026-11-25T23:59,ok,2026-11-25T23:59,correct,ok,2026-11-25T23:59,correct
+next Friday,A old,unclear,,unclear,,correct,unclear,,correct
+sometime next week,A old,unclear,,unclear,,correct,unclear,,correct
+Submit the report,A old,missing,,missing,,correct,missing,,correct
+Sunday,A old,unclear,,unclear,,correct,unclear,,correct
+Friday Dec 5,A old,unclear,,unclear,,correct,unclear,,correct
+Feb 30,A old,unclear,,unclear,,correct,unclear,,correct
+today 8am,A old,past,,past,2026-11-22T08:00,correct,past,2026-11-22T08:00,correct
+3/25/2027 6pm,"B number, clear",ok,2027-03-25T18:00,missing,,ASKED NEEDLESSLY,ok,2027-03-25T18:00,correct
+25/3/2027 6pm,"B number, clear",ok,2027-03-25T18:00,missing,,ASKED NEEDLESSLY,ok,2027-03-25T18:00,correct
+11/30,"B number, clear",ok,2026-11-30T23:59,missing,,ASKED NEEDLESSLY,ok,2026-11-30T23:59,correct
+12/12 9am,"B number, clear",ok,2026-12-12T09:00,missing,,ASKED NEEDLESSLY,ok,2026-12-12T09:00,correct
+12/25/2026 noon,"B number, clear",ok,2026-12-25T12:00,missing,,ASKED NEEDLESSLY,ok,2026-12-25T12:00,correct
+Thursday 3/4/2027,"B number, clear",ok,2027-03-04T23:59,ok,2026-11-26T23:59,WRONG SAVE,ok,2027-03-04T23:59,correct
+3/12/2027 6:00 pm,"C number, unclear",unclear,,missing,,"SAFE, WRONG REASON",unclear,,correct
+3/12/27 18:00,"C number, unclear",unclear,,missing,,"SAFE, WRONG REASON",unclear,,correct
+1/2/2027,"C number, unclear",unclear,,missing,,"SAFE, WRONG REASON",unclear,,correct
+Friday 3/12/2027,"C number, unclear",unclear,,ok,2026-11-27T23:59,WRONG SAVE,unclear,,correct
+13/13/2027,"C number, unclear",unclear,,missing,,"SAFE, WRONG REASON",unclear,,correct
+2/30/2027,"C number, unclear",unclear,,missing,,"SAFE, WRONG REASON",unclear,,correct
+Dec 1 6:00,D am/pm,unclear,,ok,2026-12-01T06:00,WRONG SAVE,unclear,,correct
+tomorrow 7:30,D am/pm,unclear,,ok,2026-11-23T07:30,WRONG SAVE,unclear,,correct
+Nov 30 18:00,D am/pm,ok,2026-11-30T18:00,ok,2026-11-30T18:00,correct,ok,2026-11-30T18:00,correct
+Nov 30 09:00,D am/pm,ok,2026-11-30T09:00,ok,2026-11-30T09:00,correct,ok,2026-11-30T09:00,correct
+in a week,E words,ok,2026-11-29T23:59,missing,,ASKED NEEDLESSLY,ok,2026-11-29T23:59,correct
+in two weeks,E words,ok,2026-12-06T23:59,missing,,ASKED NEEDLESSLY,ok,2026-12-06T23:59,correct

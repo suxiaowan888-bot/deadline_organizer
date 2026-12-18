@@ -1,0 +1,61 @@
+sentence,correct,list_label,list_judgement,llm_run,llm_label,llm_judgement,llm_seconds
+Prepare slides maybe wednesday at 3pm,UNSURE,UNSURE,correct,1,UNSURE,correct,2.63
+Prepare slides maybe wednesday at 3pm,UNSURE,UNSURE,correct,2,UNSURE,correct,0.12
+Prepare slides maybe wednesday at 3pm,UNSURE,UNSURE,correct,3,UNSURE,correct,0.13
+Submit the essay probably Friday,UNSURE,UNSURE,correct,1,UNSURE,correct,0.27
+Submit the essay probably Friday,UNSURE,UNSURE,correct,2,UNSURE,correct,0.12
+Submit the essay probably Friday,UNSURE,UNSURE,correct,3,UNSURE,correct,0.12
+Lab report due perhaps Dec 4,UNSURE,UNSURE,correct,1,UNSURE,correct,0.27
+Lab report due perhaps Dec 4,UNSURE,UNSURE,correct,2,UNSURE,correct,0.12
+Lab report due perhaps Dec 4,UNSURE,UNSURE,correct,3,UNSURE,correct,0.12
+I think the quiz is on Thursday but not sure,UNSURE,UNSURE,correct,1,UNSURE,correct,0.27
+I think the quiz is on Thursday but not sure,UNSURE,UNSURE,correct,2,UNSURE,correct,0.12
+I think the quiz is on Thursday but not sure,UNSURE,UNSURE,correct,3,UNSURE,correct,0.13
+Gym booking around Friday 6pm,UNSURE,SURE,MISSED,1,UNSURE,correct,0.27
+Gym booking around Friday 6pm,UNSURE,SURE,MISSED,2,UNSURE,correct,0.12
+Gym booking around Friday 6pm,UNSURE,SURE,MISSED,3,UNSURE,correct,0.12
+Call mom Friday-ish,UNSURE,SURE,MISSED,1,UNSURE,correct,0.27
+Call mom Friday-ish,UNSURE,SURE,MISSED,2,UNSURE,correct,0.12
+Call mom Friday-ish,UNSURE,SURE,MISSED,3,UNSURE,correct,0.12
+I guess the meeting is Monday at 10am,UNSURE,SURE,MISSED,1,UNSURE,correct,0.46
+I guess the meeting is Monday at 10am,UNSURE,SURE,MISSED,2,UNSURE,correct,0.12
+I guess the meeting is Monday at 10am,UNSURE,SURE,MISSED,3,UNSURE,correct,0.12
+Pay rent likely Dec 1,UNSURE,SURE,MISSED,1,UNSURE,correct,0.27
+Pay rent likely Dec 1,UNSURE,SURE,MISSED,2,UNSURE,correct,0.12
+Pay rent likely Dec 1,UNSURE,SURE,MISSED,3,UNSURE,correct,0.12
+Dentist possibly 3/25/2027 9am,UNSURE,UNSURE,correct,1,UNSURE,correct,0.27
+Dentist possibly 3/25/2027 9am,UNSURE,UNSURE,correct,2,UNSURE,correct,0.12
+Dentist possibly 3/25/2027 9am,UNSURE,UNSURE,correct,3,UNSURE,correct,0.12
+Group project might be due Nov 30,UNSURE,UNSURE,correct,1,UNSURE,correct,0.27
+Group project might be due Nov 30,UNSURE,UNSURE,correct,2,UNSURE,correct,0.12
+Group project might be due Nov 30,UNSURE,UNSURE,correct,3,UNSURE,correct,0.12
+Submit the report Friday at 5pm,SURE,SURE,correct,1,SURE,correct,0.23
+Submit the report Friday at 5pm,SURE,SURE,correct,2,SURE,correct,0.08
+Submit the report Friday at 5pm,SURE,SURE,correct,3,SURE,correct,0.1
+Essay due May 3,SURE,SURE,correct,1,SURE,correct,0.23
+Essay due May 3,SURE,SURE,correct,2,SURE,correct,0.09
+Essay due May 3,SURE,SURE,correct,3,SURE,correct,0.09
+I think it's due Friday at 5pm,SURE,UNSURE,ASKED NEEDLESSLY,1,UNSURE,ASKED NEEDLESSLY,0.27
+I think it's due Friday at 5pm,SURE,UNSURE,ASKED NEEDLESSLY,2,UNSURE,ASKED NEEDLESSLY,0.12
+I think it's due Friday at 5pm,SURE,UNSURE,ASKED NEEDLESSLY,3,UNSURE,ASKED NEEDLESSLY,0.12
+"Fix what might break, due Friday",SURE,UNSURE,ASKED NEEDLESSLY,1,UNSURE,ASKED NEEDLESSLY,0.27
+"Fix what might break, due Friday",SURE,UNSURE,ASKED NEEDLESSLY,2,UNSURE,ASKED NEEDLESSLY,0.12
+"Fix what might break, due Friday",SURE,UNSURE,ASKED NEEDLESSLY,3,UNSURE,ASKED NEEDLESSLY,0.12
+Dentist appointment 3/25/2027 9am,SURE,SURE,correct,1,SURE,correct,0.23
+Dentist appointment 3/25/2027 9am,SURE,SURE,correct,2,SURE,correct,0.08
+Dentist appointment 3/25/2027 9am,SURE,SURE,correct,3,SURE,correct,0.08
+Pay rent Dec 1 at 6pm,SURE,SURE,correct,1,SURE,correct,0.23
+Pay rent Dec 1 at 6pm,SURE,SURE,correct,2,SURE,correct,0.08
+Pay rent Dec 1 at 6pm,SURE,SURE,correct,3,SURE,correct,0.08
+Finish the lab report by Thursday noon,SURE,SURE,correct,1,SURE,correct,0.23
+Finish the lab report by Thursday noon,SURE,SURE,correct,2,SURE,correct,0.08
+Finish the lab report by Thursday noon,SURE,SURE,correct,3,SURE,correct,0.08
+Book the room for Maybelle's talk on Monday,SURE,SURE,correct,1,UNSURE,ASKED NEEDLESSLY,0.27
+Book the room for Maybelle's talk on Monday,SURE,SURE,correct,2,UNSURE,ASKED NEEDLESSLY,0.12
+Book the room for Maybelle's talk on Monday,SURE,SURE,correct,3,UNSURE,ASKED NEEDLESSLY,0.12
+Study for the probability exam on Wednesday,SURE,SURE,correct,1,SURE,correct,0.23
+Study for the probability exam on Wednesday,SURE,SURE,correct,2,SURE,correct,0.08
+Study for the probability exam on Wednesday,SURE,SURE,correct,3,SURE,correct,0.08
+"Submit the form tomorrow at 9am, I'm sure",SURE,SURE,correct,1,SURE,correct,0.23
+"Submit the form tomorrow at 9am, I'm sure",SURE,SURE,correct,2,SURE,correct,0.08
+"Submit the form tomorrow at 9am, I'm sure",SURE,SURE,correct,3,SURE,correct,0.08
